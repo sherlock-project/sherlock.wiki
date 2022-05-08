@@ -18,7 +18,6 @@ more detailed description of each entry.
 ```
   "Some Cool Site That Everyone Loves": {
     "errorType": "status_code",
-    "rank": 183,
     "regexCheck": "^[a-zA-Z][a-zA-Z0-9_-]*$",
     "url": "https://somecoolsitethateveryoneloves.com/members/{}",
     "urlMain": "https://somecoolsitethateveryoneloves.com",
@@ -31,11 +30,7 @@ more detailed description of each entry.
 
   Required field that defines the detection method.
   See the Detection Algorithms section below for more details about the options here.
-- **rank**
 
-  Optional field that indicates how popular the site is.
-  Note that the developer does not have to fill this in manually...  There is an automated
-  process that enters this information.
 - **regexCheck**
 
   Optional field that specifies a regular expression that only matches on a valid username.
@@ -80,7 +75,6 @@ Site JSON Data
 ```
   "BuzzFeed": {
     "errorType": "status_code",
-    "rank": 294,
     "url": "https://buzzfeed.com/{}",
     "urlMain": "https://buzzfeed.com/",
     "username_claimed":   "blue",
@@ -101,7 +95,6 @@ Site JSON Data
   "Canva": {
     "errorType": "response_url",
     "errorUrl": "https://www.canva.com/{}",
-    "rank": 214,
     "url": "https://www.canva.com/{}",
     "urlMain": "https://www.canva.com/",
     "username_claimed":   "blue",
@@ -123,7 +116,6 @@ Site JSON Data
   "Basecamp": {
     "errorMsg": "The account you were looking for doesn't exist",
     "errorType": "message",
-    "rank": 1544,
     "url": "https://{}.basecamphq.com",
     "urlMain": "https://basecamp.com/",
     "username_claimed":   "blue",
