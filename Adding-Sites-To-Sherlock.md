@@ -81,26 +81,6 @@ Site JSON Data
     "username_unclaimed": "noonewouldeverusethis77"
   },
 ```
-## Response URL
-This is the next most reliable detection method.  In this detection method, Sherlock does a request of the specific site URL which should exist if the desired username has been taken.  If the username is unclaimed, then the site returns an HTTP Status code (typically a [301 Moved Permanently](https://en.wikipedia.org/wiki/HTTP_301)).  Sites with this design will sometimes re-direct the user to the main site, or perhaps take the user to a sign-up page.
-
-For this detection method, Sherlock will ignore any attempt to follow the re-direct, and inspect the first response.  If it is a redirect, then the username is determined to be unclaimed.
-
-Here are some examples of what a site using this detection method would be configured:
-* Claimed:   https://www.canva.com/blue
-* Unclaimed: https://www.canva.com/noonewouldeverusethis77
-
-Site JSON Data
-```
-  "Canva": {
-    "errorType": "response_url",
-    "errorUrl": "https://www.canva.com/{}",
-    "url": "https://www.canva.com/{}",
-    "urlMain": "https://www.canva.com/",
-    "username_claimed":   "blue",
-    "username_unclaimed": "noonewouldeverusethis77"
-  },
-```
 
 ## Error Message
 This is the least reliable detection method.  In this detection method, Sherlock does a request of the specific site URL which should exist if the desired username has been taken.  If the username is unclaimed, then the site does not return any discernible HTTP Status code.  Sites with this design will display some error message, or perhaps directly offer the user a chance to sign-up for the site.
